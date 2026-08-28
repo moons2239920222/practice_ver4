@@ -1,0 +1,25 @@
+이 폴더를 Vercel에 올리세요.
+============================
+
+왜 오류가 났나요?
+  Vercel은 GitHub에 있는 파일로 사이트를 다시 만듭니다.
+  그런데 GitHub에 src 폴더가 없어서
+  index.html이 찾는 src/main.jsx 를 찾지 못했습니다.
+
+이 폴더는?
+  이미 만들어진 사이트입니다.
+  src 가 없어도 됩니다.
+  index.html 과 assets 폴더가 보이면 됩니다.
+
+
+Vercel에 올리는 법
+  1. GitHub Desktop → Add local repository
+  2. 이 폴더 선택:
+     Vercel에-올리기
+  3. 저장소 만들고 Publish
+  4. vercel.com → Add New → Project → Import
+  5. 설정에서 꼭 이렇게:
+     · Framework Preset: Other
+     · Build Command: (비워 두기)
+     · Output Directory: (비워 두기 또는 .)
+  6. Deploy

@@ -1,0 +1,18 @@
+이 폴더를 GitHub에 올리세요.
+==========================
+
+바탕화면 → yeonsung-smartfarm-github
+
+GitHub Desktop
+  1. File → Add local repository
+  2. 이 폴더 선택
+  3. create a repository → Create
+  4. Commit → Publish repository
+
+Vercel
+  1. Add New → Project
+  2. 방금 올린 저장소 Import
+  3. Framework Preset: Other
+  4. Build Command: 비워 두기
+  5. Output Directory: 비워 두기
+  6. Deploy
